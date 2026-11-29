@@ -377,10 +377,10 @@
       "visible": true,
       "stars": 3,
       "tier": "secondaire",
-      "version": "0.170.7",
-      "updated": "2026-11-27",
+      "version": "0.173.0",
+      "updated": "2026-11-29",
       "lastChanges": [
-        "Au labo : les cartes du soir montrent la nouvelle série « La percée » (le crapouillot, le nid du matin, le moteur gonflé, le FT du matin, l'escadrille)"
+        "Édition itch : un bouton « À la personne » et la touche V entrent dans l'homme ou l'engin qu'on regarde (l'engin choisi, l'homme sous le pointeur, sinon un homme du régiment choisi)"
       ],
       "roadmap": [
         "**Les vues à la personne, deuxième passe** (v0.165.0 → v0.169.0) — **à mesurer** :",
