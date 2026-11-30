@@ -377,10 +377,10 @@
       "visible": true,
       "stars": 3,
       "tier": "secondaire",
-      "version": "0.173.0",
+      "version": "0.174.0",
       "updated": "2026-11-29",
       "lastChanges": [
-        "Édition itch : un bouton « À la personne » et la touche V entrent dans l'homme ou l'engin qu'on regarde (l'engin choisi, l'homme sous le pointeur, sinon un homme du régiment choisi)"
+        "Édition itch : le premier jour est guidé, quatre consignes d'une ligne (choisir, marcher, barrage, entrer dans un homme), qui s'effacent seules et se coupent dans les réglages"
       ],
       "roadmap": [
         "**Les vues à la personne, deuxième passe** (v0.165.0 → v0.169.0) — **à mesurer** :",
