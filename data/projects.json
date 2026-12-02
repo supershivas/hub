@@ -864,11 +864,10 @@
       "visible": true,
       "stars": 1,
       "tier": "secondaire",
-      "version": "1.160.0",
-      "updated": "2026-11-30",
+      "version": "1.168.1",
+      "updated": "2026-12-01",
       "lastChanges": [
-        "Liste d'icônes : les éléments se saisissent dans le tableau de données comme les autres dataviz (icône, texte mis en forme, couleur de l'icône) ; la couleur d'une icône se choisit aussi au clic dans l'aperçu",
-        "Valeurs chiffrées : un clic sur une valeur permet, en plus de changer le nombre, de régler le style de toutes les valeurs (gras, italique, souligné, taille, couleur)"
+        "La carte Factsheet creator de l'accueil ouvre la nouvelle app autonome (supershivas.github.io/factsheet-creator)"
       ]
     },
     {
@@ -933,6 +932,35 @@
         "Flux en 3D ; légende de la couche Flux",
         "D'autres missions (personnes / h avec l'occupation de jeu, conflits, bus) ; récompense (étoiles ?) à redéfinir",
         "Les bandeaux experts restent denses (section, carrefour, flux)"
+      ]
+    },
+    {
+      "slug": "factsheet-creator",
+      "title": "Factsheet creator",
+      "type": "app",
+      "tech": "Vanilla JS",
+      "stack": [
+        "Vanilla JS"
+      ],
+      "tags": [],
+      "summary": "À compléter.",
+      "thumbnail": "assets/projects/factsheet-creator/thumb.jpg",
+      "screenshots": [],
+      "links": {
+        "demo": "https://supershivas.github.io/factsheet-creator/",
+        "repo": "https://github.com/supershivas/factsheet-creator",
+        "article": null,
+        "sources": []
+      },
+      "status": "active",
+      "tier": "secondaire",
+      "stars": 1,
+      "featured": false,
+      "visible": true,
+      "version": "1.0.1",
+      "updated": "2026-12-01",
+      "lastChanges": [
+        "Projets dataviz : la couleur choisie pour les valeurs (chiffres des graphiques) s'applique aussi aux valeurs écrites dans une barre claire, qui restaient à la couleur du texte par défaut"
       ]
     }
   ],
