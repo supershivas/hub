@@ -336,10 +336,12 @@
       "visible": true,
       "stars": 3,
       "tier": "secondaire",
-      "version": "1.63.2",
-      "updated": "2026-11-27",
+      "version": "1.66.0",
+      "updated": "2026-12-02",
       "lastChanges": [
-        "Remplir : toucher une petite zone (plus étroite que le trou à boucher) la remplit, au lieu de remplir la zone voisine"
+        "Barre d'outils allégée : pinceau, gomme, remplir, sélection, bulles ; estompe, formes, masque et déplacer la vue passent au clavier et au menu « … » de la planche",
+        "Pinceau : un trait tenu immobile à la fin se redresse en ligne droite (ou en ellipse s'il se referme)",
+        "Bulles : un toucher dans la case propose d'abord le type de bulle, puis la pose à cet endroit ; le menu « … » n'apparaît plus pendant le dessin"
       ],
       "roadmap": [
         "Fond perdu au stylet : dessiner depuis la marge grise sur la couverture",
@@ -377,12 +379,11 @@
       "visible": true,
       "stars": 3,
       "tier": "secondaire",
-      "version": "0.175.0",
-      "updated": "2026-11-30",
+      "version": "0.176.2",
+      "updated": "2026-12-02",
       "lastChanges": [
-        "Édition itch : la campagne en arbre, 3 ou 5 parties de 1 à 5 jours, un boss annoncé, une doctrine au départ, les secteurs à choisir entre deux parties",
-        "Les chars, les avions, le gaz… arrivent un par un ; le général d'en face apprend ce qu'on utilise",
-        "Les cartes et les survivants passent d'une partie à l'autre ; finir une campagne ouvre un galon et une carte nouvelle"
+        "Les paquets du soir ont une épaisseur qui suit le nombre de cartes, des dentelures et des soudures plus fines, un léger bombé",
+        "Leurs textes sont en relief, à l'encre mate (commun), métal (brillant) ou irisée (rose)"
       ],
       "roadmap": [
         "**Les vues à la personne, deuxième passe** (v0.165.0 → v0.169.0) — **à mesurer** :",
