@@ -379,19 +379,19 @@
       "visible": true,
       "stars": 3,
       "tier": "secondaire",
-      "version": "0.176.2",
-      "updated": "2026-12-02",
+      "version": "0.176.14",
+      "updated": "2026-12-04",
       "lastChanges": [
-        "Les paquets du soir ont une épaisseur qui suit le nombre de cartes, des dentelures et des soudures plus fines, un léger bombé",
-        "Leurs textes sont en relief, à l'encre mate (commun), métal (brillant) ou irisée (rose)"
+        "Plus aucun marron sur les cartes du soir et leurs paquets : les cartes et le paquet commun sont en os",
+        "Le paquet brillant est bleu, avec des reflets turquoise et bleu ciel ; les titres irisés se lisent sur l'os"
       ],
       "roadmap": [
+        "**Les sauvegardes de l'édition itch** : décider avant le lot 7 si une mise à jour relit une campagne en cours (plus bas, « on verra en temps utile » : ce temps est avant la distribution).",
+        "**Un playtest par quelqu'un d'autre** : les chantiers « à mesurer » (vues à la personne, largages et caprices, nombres de la campagne) n'ont pas d'autre moyen d'être tranchés ; une ou deux personnes, une campagne courte, ce qu'elles ne comprennent pas.",
+        "**La difficulté pour le public itch**, plus large : le niveau par défaut et le premier secteur de la campagne.",
+        "**Les crédits et les licences** : un écran (ou une page) qui cite three.js, les bruitages CC0, la musique ; la distribution (lot 7) doit les emporter.",
         "**Les vues à la personne, deuxième passe** (v0.165.0 → v0.169.0) — **à mesurer** :",
-        "**Fluidité** (Jérôme, v0.134.1 : « le jeu lag ») — **en cours** : attend les",
-        "**Les largages et les caprices** (v0.162.0, v0.163.0) — **à mesurer** : la",
-        "**Le jeu à deux** (lockstep, WebRTC, ntfy.sh) : **gardé tel qu'il est dans le",
-        "**Le labo lumière** (`js/lumiere/`) : son passage en jeu (`docs/chantiers/lumiere-vers-le-jeu.md`).",
-        "**L'atelier d'animation** : `docs/chantiers/animations-vers-le-jeu.md`."
+        "**Fluidité** (Jérôme, v0.134.1 : « le jeu lag ») — **en cours** : attend les"
       ]
     },
     {
