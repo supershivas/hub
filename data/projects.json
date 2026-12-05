@@ -379,11 +379,11 @@
       "visible": true,
       "stars": 3,
       "tier": "secondaire",
-      "version": "0.183.0",
+      "version": "0.185.0",
       "updated": "2026-12-05",
       "lastChanges": [
-        "Un vieux secteur : la crête, le saillant et la moitié des cartes tirées ont déjà vu la guerre ; des cratères d'avant repris par l'herbe, des tranchées abandonnées où l'on s'abrite des éclats, des arbres fauchés",
-        "Les autres secteurs commencent intacts ; le survol dit « Un vieux cratère » ou « Une tranchée abandonnée »"
+        "Un prototype à part, Destruction : on rase un village et sa garnison, à tirs infinis (…/cyclop/destruction/)",
+        "Trois puissances au clic, une quatrième qui se charge ; une barre de vie au-dessus de chaque régiment"
       ],
       "roadmap": [
         "**Les sauvegardes de l'édition itch** : décider avant le lot 7 si une mise à jour relit une campagne en cours (plus bas, « on verra en temps utile » : ce temps est avant la distribution).",
