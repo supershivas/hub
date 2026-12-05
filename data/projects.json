@@ -379,10 +379,11 @@
       "visible": true,
       "stars": 3,
       "tier": "secondaire",
-      "version": "0.181.1",
-      "updated": "2026-12-04",
+      "version": "0.183.0",
+      "updated": "2026-12-05",
       "lastChanges": [
-        "Au-delà du bord de la carte, le relief continue sans marche, et le front des secteurs voisins (tranchées, cratères) se prolonge jusqu'à l'horizon"
+        "Un vieux secteur : la crête, le saillant et la moitié des cartes tirées ont déjà vu la guerre ; des cratères d'avant repris par l'herbe, des tranchées abandonnées où l'on s'abrite des éclats, des arbres fauchés",
+        "Les autres secteurs commencent intacts ; le survol dit « Un vieux cratère » ou « Une tranchée abandonnée »"
       ],
       "roadmap": [
         "**Les sauvegardes de l'édition itch** : décider avant le lot 7 si une mise à jour relit une campagne en cours (plus bas, « on verra en temps utile » : ce temps est avant la distribution).",
