@@ -379,11 +379,11 @@
       "visible": true,
       "stars": 3,
       "tier": "secondaire",
-      "version": "0.185.0",
-      "updated": "2026-12-05",
+      "version": "0.186.1",
+      "updated": "2026-12-06",
       "lastChanges": [
-        "Un prototype à part, Destruction : on rase un village et sa garnison, à tirs infinis (…/cyclop/destruction/)",
-        "Trois puissances au clic, une quatrième qui se charge ; une barre de vie au-dessus de chaque régiment"
+        "Destruction se joue au doigt, sur téléphone et tablette : toucher pour tirer, un doigt pour déplacer, deux pour zoomer et tourner",
+        "Destruction : un appui long n'ouvre plus la recherche ni le menu du navigateur"
       ],
       "roadmap": [
         "**Les sauvegardes de l'édition itch** : décider avant le lot 7 si une mise à jour relit une campagne en cours (plus bas, « on verra en temps utile » : ce temps est avant la distribution).",
