@@ -379,11 +379,10 @@
       "visible": true,
       "stars": 3,
       "tier": "secondaire",
-      "version": "0.186.1",
+      "version": "0.188.3",
       "updated": "2026-12-06",
       "lastChanges": [
-        "Destruction se joue au doigt, sur téléphone et tablette : toucher pour tirer, un doigt pour déplacer, deux pour zoomer et tourner",
-        "Destruction : un appui long n'ouvre plus la recherche ni le menu du navigateur"
+        "De près, l'image ne rame plus sous les obus : le sol n'envoie plus à la carte graphique que ce qui a changé (dans le jeu aussi)"
       ],
       "roadmap": [
         "**Les sauvegardes de l'édition itch** : décider avant le lot 7 si une mise à jour relit une campagne en cours (plus bas, « on verra en temps utile » : ce temps est avant la distribution).",
