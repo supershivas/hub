@@ -957,10 +957,12 @@
       "stars": 1,
       "featured": false,
       "visible": true,
-      "version": "1.2.2",
-      "updated": "2026-12-04",
+      "version": "1.6.0",
+      "updated": "2026-12-07",
       "lastChanges": [
-        "L'accueil range toutes les factsheets gardées dans ce navigateur dans une seule catégorie « Factsheets » (fin de « Récents » et « Enregistrés ») ; aucune n'est plus effacée automatiquement"
+        "Deux nouveaux types de dataviz : barres empilées horizontales et barres empilées verticales",
+        "Valeurs et noms qui ne rentrent pas dans leur segment : reportés hors de la barre avec un trait de repère (mêmes formes que l’anneau), déplaçables à la main dans l’aperçu",
+        "Barres horizontales empilées : nom de chaque segment sous lui, aligné à sa gauche ; textes reportés au-dessus ou en dessous de la barre"
       ]
     }
   ],
