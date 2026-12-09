@@ -957,12 +957,10 @@
       "stars": 1,
       "featured": false,
       "visible": true,
-      "version": "1.9.1",
-      "updated": "2026-12-08",
+      "version": "1.11.5",
+      "updated": "2026-12-09",
       "lastChanges": [
-        "Le rouge ne marque plus que les boutons principaux : sélections, survols et fil d’Ariane passent en neutre",
-        "Le panneau de gauche se règle à la poignée (double-clic : largeur d’origine) ; les noms tronqués ont une infobulle",
-        "Jauges Recto / Verso expliquées, alerte seulement au-delà de 100 % ; nom du document retiré de l’en-tête (l’onglet suffit) ; infobulles sur chaque icône de la barre de survol"
+        "Atelier : un jeton GitHub expiré n’empêche plus de voir et d’ouvrir les projets publiés (seule la publication demande un jeton valide)"
       ]
     }
   ],
