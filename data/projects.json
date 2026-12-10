@@ -957,10 +957,10 @@
       "stars": 1,
       "featured": false,
       "visible": true,
-      "version": "1.11.5",
+      "version": "1.16.1",
       "updated": "2026-12-09",
       "lastChanges": [
-        "Atelier : un jeton GitHub expiré n’empêche plus de voir et d’ouvrir les projets publiés (seule la publication demande un jeton valide)"
+        "Importer ou coller une section en visant une colonne : la question dit qu’on se place par rapport à la section qui la contient, et « Remplacer » n’est plus proposé (il effaçait toute cette section)"
       ]
     }
   ],
