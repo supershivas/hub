@@ -957,10 +957,11 @@
       "stars": 1,
       "featured": false,
       "visible": true,
-      "version": "1.16.1",
-      "updated": "2026-12-09",
+      "version": "1.19.3",
+      "updated": "2026-12-10",
       "lastChanges": [
-        "Importer ou coller une section en visant une colonne : la question dit qu’on se place par rapport à la section qui la contient, et « Remplacer » n’est plus proposé (il effaçait toute cette section)"
+        "À la toute première ouverture, plus de factsheet d’exemple : l’accueil propose directement de créer une factsheet, un projet dataviz ou d’ouvrir un fichier",
+        "La visite guidée commence désormais par le menu principal (Fichier, Édition, Texte, Affichage, Aide)"
       ]
     }
   ],
