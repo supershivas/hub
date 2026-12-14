@@ -957,11 +957,12 @@
       "stars": 1,
       "featured": false,
       "visible": true,
-      "version": "1.19.3",
-      "updated": "2026-12-10",
+      "version": "1.23.0",
+      "updated": "2026-12-14",
       "lastChanges": [
-        "À la toute première ouverture, plus de factsheet d’exemple : l’accueil propose directement de créer une factsheet, un projet dataviz ou d’ouvrir un fichier",
-        "La visite guidée commence désormais par le menu principal (Fichier, Édition, Texte, Affichage, Aide)"
+        "Placement : le sunburst et les bulles se déplacent à gauche ou à droite quand ils sont moins larges que la dataviz (réglage ou poignée du centre) ; les pictogrammes simples horizontaux aussi",
+        "« Plus grand en premier » range les lignes des barres, barres empilées, pictogrammes et gaufre ; sunburst, treemap et bulles peuvent garder l’ordre des données",
+        "Nuage de points et noms au bout des courbes : une étiquette se tire à la souris et reste reliée à son point par un trait (« Positions auto » les remet en place)"
       ]
     }
   ],
