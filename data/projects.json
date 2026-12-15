@@ -957,12 +957,10 @@
       "stars": 1,
       "featured": false,
       "visible": true,
-      "version": "1.23.0",
-      "updated": "2026-12-14",
+      "version": "1.26.1",
+      "updated": "2026-12-15",
       "lastChanges": [
-        "Placement : le sunburst et les bulles se déplacent à gauche ou à droite quand ils sont moins larges que la dataviz (réglage ou poignée du centre) ; les pictogrammes simples horizontaux aussi",
-        "« Plus grand en premier » range les lignes des barres, barres empilées, pictogrammes et gaufre ; sunburst, treemap et bulles peuvent garder l’ordre des données",
-        "Nuage de points et noms au bout des courbes : une étiquette se tire à la souris et reste reliée à son point par un trait (« Positions auto » les remet en place)"
+        "Labo : les sujets dont la variante est déjà dans l’app sont retirés ; restent le chiffre clé, la galerie des dataviz, la barre de texte et les pistes à ajouter"
       ]
     }
   ],
