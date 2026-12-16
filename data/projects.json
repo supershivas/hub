@@ -864,10 +864,11 @@
       "visible": true,
       "stars": 1,
       "tier": "secondaire",
-      "version": "1.168.1",
-      "updated": "2026-12-01",
+      "version": "1.171.0",
+      "updated": "2026-12-15",
       "lastChanges": [
-        "La carte Factsheet creator de l'accueil ouvre la nouvelle app autonome (supershivas.github.io/factsheet-creator)"
+        "Europa 3D : ambiances selon la saison et l'heure, à l'heure réelle de Bruxelles par défaut ; bouton Ambiance pour choisir saison, moment (aube, jour, crépuscule, nuit) ou heure",
+        "Ciel, soleil et ombres suivent la vraie course du soleil ; la nuit, la lanterne et les fenêtres du quartier s'allument ; arbres, neige, pétales et feuilles selon la saison"
       ]
     },
     {
@@ -957,10 +958,10 @@
       "stars": 1,
       "featured": false,
       "visible": true,
-      "version": "1.26.1",
+      "version": "1.26.3",
       "updated": "2026-12-15",
       "lastChanges": [
-        "Labo : les sujets dont la variante est déjà dans l’app sont retirés ; restent le chiffre clé, la galerie des dataviz, la barre de texte et les pistes à ajouter"
+        "Champ de texte riche du panneau : il démarre sur une ligne et grandit avec le texte, sans barre de défilement"
       ]
     }
   ],
