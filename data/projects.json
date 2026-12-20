@@ -68,11 +68,12 @@
       "visible": true,
       "stars": 5,
       "tier": "primaire",
-      "version": "1.40.1",
-      "updated": "2026-10-13",
+      "version": "1.40.3",
+      "updated": "2026-12-20",
       "lastChanges": [
-        "Export d'une sélection : on coche les entrées du journal une à une (avec recherche et « Tout cocher »)",
-        "Chaque page indique combien de sous-pages elle emporte ; celles-ci sont cochées d'office"
+        "Au lancement de l'app installée sur iPhone : écran rouge et cercle blanc immédiatement, au lieu d'un écran blanc",
+        "Le cercle d'ouverture ne bouge plus : il est d'emblée à sa place et à sa taille, jusqu'à l'effet de lentille",
+        "Polices servies par l'app : l'écran d'ouverture s'affiche plus tôt"
       ]
     },
     {
