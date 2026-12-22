@@ -68,12 +68,10 @@
       "visible": true,
       "stars": 5,
       "tier": "primaire",
-      "version": "1.40.3",
-      "updated": "2026-12-20",
+      "version": "1.41.1",
+      "updated": "2026-12-21",
       "lastChanges": [
-        "Au lancement de l'app installée sur iPhone : écran rouge et cercle blanc immédiatement, au lieu d'un écran blanc",
-        "Le cercle d'ouverture ne bouge plus : il est d'emblée à sa place et à sa taille, jusqu'à l'effet de lentille",
-        "Polices servies par l'app : l'écran d'ouverture s'affiche plus tôt"
+        "Supprime le grand vide entre l'introduction d'un portail et ses sections"
       ]
     },
     {
@@ -866,11 +864,11 @@
       "visible": true,
       "stars": 1,
       "tier": "secondaire",
-      "version": "1.171.0",
-      "updated": "2026-12-15",
+      "version": "1.173.0",
+      "updated": "2026-12-21",
       "lastChanges": [
-        "Europa 3D : ambiances selon la saison et l'heure, à l'heure réelle de Bruxelles par défaut ; bouton Ambiance pour choisir saison, moment (aube, jour, crépuscule, nuit) ou heure",
-        "Ciel, soleil et ombres suivent la vraie course du soleil ; la nuit, la lanterne et les fenêtres du quartier s'allument ; arbres, neige, pétales et feuilles selon la saison"
+        "Europa 3D : lanterne et atrium aux vraies proportions (relevées sur les plans de Samyn and Partners) : la lanterne remplit presque l'atrium, grand axe nord-sud ; tapis rouge à mi-chemin entre la lanterne et les murs",
+        "Le quartier reprend les vrais bâtiments, rues et arbres (OpenStreetMap) ; un bâtiment qui masquerait l'Europa s'efface"
       ]
     },
     {
