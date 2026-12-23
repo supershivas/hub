@@ -963,6 +963,46 @@
       "lastChanges": [
         "Champ de texte riche du panneau : il démarre sur une ligne et grandit avec le texte, sans barre de défilement"
       ]
+    },
+    {
+      "slug": "cyclop-td",
+      "title": "Cyclopéen : tenir la ligne",
+      "type": "app",
+      "tech": "Vanilla JS",
+      "stack": [
+        "Vanilla JS"
+      ],
+      "tags": [],
+      "summary": "Tower defense en pixel art, vu du dessus, une campagne de quinze missions en 14-18. Terrain destructible, lignes de vue réelles, vagues qui choisissent leur chemin.",
+      "thumbnail": "assets/projects/cyclop-td/thumb.jpg",
+      "screenshots": [],
+      "links": {
+        "demo": "https://supershivas.github.io/cyclop-td/",
+        "repo": "https://github.com/supershivas/cyclop-td",
+        "article": null,
+        "sources": []
+      },
+      "status": "active",
+      "tier": "secondaire",
+      "stars": 1,
+      "featured": false,
+      "visible": true,
+      "version": "0.2.0",
+      "updated": "2026-12-23",
+      "lastChanges": [
+        "Campagne de quinze missions, d’août 1914 à novembre 1917, sur une carte à embranchements",
+        "Trois nouveaux types de missions : forteresse, chemins et ponts, convoi",
+        "Trois arbres de compétences à remplir avec les étoiles, redistribuables à tout moment",
+        "Améliorer en pleine bataille : une flèche verte signale les défenses, et le niveau 3 offre deux spécialités"
+      ],
+      "roadmap": [
+        "Lisibilité et confort sur un vrai iPhone et avec un vrai Backbone.",
+        "Mixage du son, jamais écouté sur téléphone.",
+        "Difficulté ressentie : les robots ne remplacent pas un joueur.",
+        "Mode sans fin après la douzième vague.",
+        "Une défense propre à chaque front.",
+        "Mission de contre-attaque : avancer sa ligne et détruire les batteries (proposée en 0.2.0, pas retenue pour l'instant)."
+      ]
     }
   ],
   "ignoredRepos": [
