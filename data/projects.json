@@ -987,17 +987,17 @@
       "stars": 1,
       "featured": false,
       "visible": true,
-      "version": "0.2.0",
+      "version": "0.5.0",
       "updated": "2026-12-23",
       "lastChanges": [
-        "Campagne de quinze missions, d’août 1914 à novembre 1917, sur une carte à embranchements",
-        "Trois nouveaux types de missions : forteresse, chemins et ponts, convoi",
-        "Trois arbres de compétences à remplir avec les étoiles, redistribuables à tout moment",
-        "Améliorer en pleine bataille : une flèche verte signale les défenses, et le niveau 3 offre deux spécialités"
+        "Les défenses arrivent une par une au fil de la campagne, chacune présentée sur une carte",
+        "Tuto de trois gestes à la première mission, qu’on peut passer",
+        "La roue remplace la barre du bas : touche le sol pour construire, une défense pour l’améliorer",
+        "Nouvel habillage en plaques émaillées, sur tous les écrans"
       ],
       "roadmap": [
         "Lisibilité et confort sur un vrai iPhone et avec un vrai Backbone.",
-        "Mixage du son, jamais écouté sur téléphone.",
+        "Son refait en 0.4.0 d'après des mesures : à faire écouter par Jérôme sur téléphone et au casque. Piste suivante si la synthèse ne suffit pas : de vrais enregistrements libres de droits.",
         "Difficulté ressentie : les robots ne remplacent pas un joueur.",
         "Mode sans fin après la douzième vague.",
         "Une défense propre à chaque front.",
