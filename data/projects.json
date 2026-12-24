@@ -864,11 +864,10 @@
       "visible": true,
       "stars": 1,
       "tier": "secondaire",
-      "version": "1.173.0",
-      "updated": "2026-12-21",
+      "version": "1.173.2",
+      "updated": "2026-12-24",
       "lastChanges": [
-        "Europa 3D : lanterne et atrium aux vraies proportions (relevées sur les plans de Samyn and Partners) : la lanterne remplit presque l'atrium, grand axe nord-sud ; tapis rouge à mi-chemin entre la lanterne et les murs",
-        "Le quartier reprend les vrais bâtiments, rues et arbres (OpenStreetMap) ; un bâtiment qui masquerait l'Europa s'efface"
+        "Europa 3D : les bâtiments voisins restent de simples silhouettes, sans fausses fenêtres allumées la nuit"
       ]
     },
     {
@@ -987,13 +986,13 @@
       "stars": 1,
       "featured": false,
       "visible": true,
-      "version": "0.5.0",
-      "updated": "2026-12-23",
+      "version": "0.7.0",
+      "updated": "2026-12-24",
       "lastChanges": [
-        "Les défenses arrivent une par une au fil de la campagne, chacune présentée sur une carte",
-        "Tuto de trois gestes à la première mission, qu’on peut passer",
-        "La roue remplace la barre du bas : touche le sol pour construire, une défense pour l’améliorer",
-        "Nouvel habillage en plaques émaillées, sur tous les écrans"
+        "Nouveau tuto, qui se lance à chaque nouvelle campagne : une main montre chaque geste, une idée à la fois, jusqu’à la fin de la première mission",
+        "Il montre d’abord l’ennemi, son chemin et ta tranchée ; un bouton peut lire les phrases à voix haute",
+        "Le chemin de l’ennemi est tracé par des flèches rouges au sol, plus par des traits qui ressemblaient à des balles",
+        "Rien ne démarre avant que tu touches « Prêt ! » ; dans la première mission, jamais de compte à rebours"
       ],
       "roadmap": [
         "Lisibilité et confort sur un vrai iPhone et avec un vrai Backbone.",
