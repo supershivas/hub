@@ -986,13 +986,13 @@
       "stars": 1,
       "featured": false,
       "visible": true,
-      "version": "0.7.0",
+      "version": "0.9.0",
       "updated": "2026-12-24",
       "lastChanges": [
-        "Nouveau tuto, qui se lance à chaque nouvelle campagne : une main montre chaque geste, une idée à la fois, jusqu’à la fin de la première mission",
-        "Il montre d’abord l’ennemi, son chemin et ta tranchée ; un bouton peut lire les phrases à voix haute",
-        "Le chemin de l’ennemi est tracé par des flèches rouges au sol, plus par des traits qui ressemblaient à des balles",
-        "Rien ne démarre avant que tu touches « Prêt ! » ; dans la première mission, jamais de compte à rebours"
+        "Chaque assaut d’une vague attaque un autre secteur, avec un autre rôle : ouvrir la voie, harceler, percer",
+        "Le plan de l’ennemi se lit avant la bataille : flèches numérotées sur le terrain, secteurs et effectifs dans la prévision",
+        "Sept secondes avant chaque nouvel assaut, un message dit où il frappe, pour déplacer tes réserves",
+        "Les portées sont plus courtes : une seule bonne position ne couvre plus tout le front"
       ],
       "roadmap": [
         "Lisibilité et confort sur un vrai iPhone et avec un vrai Backbone.",
@@ -1001,6 +1001,35 @@
         "Mode sans fin après la douzième vague.",
         "Une défense propre à chaque front.",
         "Mission de contre-attaque : avancer sa ligne et détruire les batteries (proposée en 0.2.0, pas retenue pour l'instant)."
+      ]
+    },
+    {
+      "slug": "paris-1871",
+      "title": "Paris 1871",
+      "type": "app",
+      "tech": "Vanilla JS",
+      "stack": [
+        "Vanilla JS"
+      ],
+      "tags": [],
+      "summary": "À compléter.",
+      "thumbnail": "assets/projects/paris-1871/thumb.jpg",
+      "screenshots": [],
+      "links": {
+        "demo": "https://supershivas.github.io/paris-1871/",
+        "repo": "https://github.com/supershivas/paris-1871",
+        "article": null,
+        "sources": []
+      },
+      "status": "active",
+      "tier": "secondaire",
+      "stars": 1,
+      "featured": false,
+      "visible": true,
+      "version": "1.0.1",
+      "updated": "2026-12-24",
+      "lastChanges": [
+        "Ajoute un écran de chargement pendant la construction de la ville"
       ]
     }
   ],
