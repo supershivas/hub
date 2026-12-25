@@ -986,13 +986,12 @@
       "stars": 1,
       "featured": false,
       "visible": true,
-      "version": "0.12.0",
+      "version": "0.18.1",
       "updated": "2026-12-25",
       "lastChanges": [
-        "Au niveau 2, chaque unité apprend une nouvelle action : grenades, longues rafales, coup double, char avec mitrailleuse…",
-        "Le gaz, les tirs de barrage et les avions sont annoncés avant la vague",
-        "Le gaz ne couvre plus qu’une partie du front, marquée sur le terrain. Un bouton Masques protège toute la ligne pour la vague",
-        "La pause entre deux vagues dure toujours 35 secondes, même en vitesse x2 ou x3"
+        "Sur iPad, les boutons du haut ne passent plus sous la barre d’état",
+        "Les textes des cartes sont un peu plus petits, et rapetissent encore s’il le faut : plus rien ne dépasse",
+        "Après la dernière vague, le compteur n’annonce plus une vague de trop"
       ],
       "roadmap": [
         "Lisibilité et confort sur un vrai iPhone et avec un vrai Backbone.",
