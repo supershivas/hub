@@ -986,13 +986,13 @@
       "stars": 1,
       "featured": false,
       "visible": true,
-      "version": "0.20.0",
+      "version": "0.21.0",
       "updated": "2026-12-26",
       "lastChanges": [
-        "Nouvelle vue de trois quarts : les soldats, les héros, les arbres, les chars et le décor sont debout, dans les quinze missions",
-        "Neuf sortes d’arbres à reconnaître, jeunes, adultes, vieux, morts ou brûlés, et ils bougent avec le vent",
-        "Le décor est vivant : herbes, reflets, fumées, barques, drapeaux",
-        "Chars, colosse, tourelle du fort et péniches redessinés avec bien plus de détails"
+        "Deux secrets sont cachés dans la campagne : ouvre l’œil, quelque chose brille dans le décor",
+        "Une vraie fumée, qui tourbillonne et que les explosions bousculent : en bataille, sur la carte, au titre et dans les écrans",
+        "Le champ de bataille vit : corbeaux, lapins, rats, chien messager, traces de pas, soldats qui mangent, saluent et sautent de joie",
+        "Des munitions faciles à distinguer, un lance-flammes brûlant et des incendies de toutes les tailles"
       ],
       "roadmap": [
         "Lisibilité et confort sur un vrai iPhone et avec un vrai Backbone.",
