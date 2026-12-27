@@ -986,13 +986,12 @@
       "stars": 1,
       "featured": false,
       "visible": true,
-      "version": "0.21.0",
-      "updated": "2026-12-26",
+      "version": "0.23.0",
+      "updated": "2026-12-27",
       "lastChanges": [
-        "Deux secrets sont cachés dans la campagne : ouvre l’œil, quelque chose brille dans le décor",
-        "Une vraie fumée, qui tourbillonne et que les explosions bousculent : en bataille, sur la carte, au titre et dans les écrans",
-        "Le champ de bataille vit : corbeaux, lapins, rats, chien messager, traces de pas, soldats qui mangent, saluent et sautent de joie",
-        "Des munitions faciles à distinguer, un lance-flammes brûlant et des incendies de toutes les tailles"
+        "Les chevaux sont redessinés : vrai galop, trois robes, ils se cabrent et tombent",
+        "À l’écran-titre, de grandes volutes montent lentement, couleur de feu puis noires",
+        "La pause tient sur un seul écran ; Options et Commandes ont leur page"
       ],
       "roadmap": [
         "Lisibilité et confort sur un vrai iPhone et avec un vrai Backbone.",
