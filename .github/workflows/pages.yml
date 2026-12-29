@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -33,5 +34,17 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+      # L'archive n'est visible dans l'API qu'après quelques secondes : sans attente, deploy-pages
+      # répond « No artifacts named github-pages ».
+      - name: Attendre que l'archive soit visible
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 20); do
+            n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq .total_count || echo 0)
+            [ "$n" -gt 0 ] && break
+            sleep 3
+          done
+          sleep 5
       - id: deployment
         uses: actions/deploy-pages@v4
