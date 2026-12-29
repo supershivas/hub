@@ -72,7 +72,11 @@
       "updated": "2026-12-29",
       "lastChanges": [
         "Ouvre l'app presque immédiatement : le dernier accueil s'affiche tout de suite, puis se met à jour en arrière-plan"
-      ]
+      ],
+      "capture": {
+        "version": "1.42.0",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "source",
@@ -103,7 +107,11 @@
       "updated": "2026-10-06",
       "lastChanges": [
         "La date de chaque note est modifiable d'un clic (l'heure est conservée) ; la note et son jalon sur la frise se déplacent, avec un lien « Annuler »"
-      ]
+      ],
+      "capture": {
+        "version": "1.12.0",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "projetV",
@@ -137,7 +145,11 @@
       "version": "1.0.1",
       "lastChanges": [
         "L'icône de l'app s'affiche aussi dans les navigateurs et les liens qui demandent favicon.ico"
-      ]
+      ],
+      "capture": {
+        "version": "1.0.1",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "stockportfolio",
@@ -170,7 +182,11 @@
       "version": "1.0.1",
       "lastChanges": [
         "L'icône de l'app s'affiche aussi dans les navigateurs et les liens qui demandent favicon.ico"
-      ]
+      ],
+      "capture": {
+        "version": "1.0.1",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "studio-crea",
@@ -200,7 +216,11 @@
       "updated": "2026-09-30",
       "lastChanges": [
         "L'icône de l'app s'affiche aussi dans les navigateurs et les liens qui demandent favicon.ico"
-      ]
+      ],
+      "capture": {
+        "version": "1.10.1",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "elec-aiti",
@@ -232,7 +252,11 @@
       "updated": "2026-09-30",
       "lastChanges": [
         "L'icône de l'app s'affiche aussi dans les navigateurs et les liens qui demandent favicon.ico"
-      ]
+      ],
+      "capture": {
+        "version": "1.0.1",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "roomplanner",
@@ -267,7 +291,11 @@
       "lastChanges": [
         "Bureau MITTZON aussi en 160 × 80 cm",
         "Bureaux et tables : lampe Tolomeo Micro bleue en option, elle éclaire vraiment le plateau en 3D"
-      ]
+      ],
+      "capture": {
+        "version": "1.14.0",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "pixel-studio",
@@ -305,7 +333,10 @@
         "7. Estompe / doigt adapté aux pixels (P, PS)",
         "8. Mode de fusion propre à chaque pinceau (PS)"
       ],
-      "updated": "2026-10-05"
+      "updated": "2026-10-05",
+      "capture": {
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "fusain",
@@ -349,7 +380,11 @@
         "Afficher l'exercice du jour de la tâche planifiée dans Fusain",
         "Faire remonter dans le scénario les bulles corrigées dans le dessin (compliqué : seulement si le besoin se confirme)",
         "Fond perdu au stylet : dessiner depuis la marge grise sur la couverture"
-      ]
+      ],
+      "capture": {
+        "version": "1.70.0",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "cyclop",
@@ -390,7 +425,11 @@
         "**Les crédits et les licences** : un écran (ou une page) qui cite three.js, les bruitages CC0, la musique ; la distribution (lot 7) doit les emporter.",
         "**Les vues à la personne, deuxième passe** (v0.165.0 → v0.169.0) — **à mesurer** :",
         "**Fluidité** (Jérôme, v0.134.1 : « le jeu lag ») — **en cours** : attend les"
-      ]
+      ],
+      "capture": {
+        "version": "0.188.3",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "hapax",
@@ -427,7 +466,11 @@
       ],
       "roadmap": [
         "Validation de Jérôme en jouant sur téléphone → 1.0.0 sur sa décision"
-      ]
+      ],
+      "capture": {
+        "version": "0.1.0",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "k2",
@@ -462,7 +505,11 @@
       "lastChanges": [
         "On peut faire défiler la paroi (glisser, molette, PageUp / PageDown) pour revoir le chemin parcouru, avec un bouton pour revenir au joueur",
         "La recherche de Firefox ne se déclenche plus quand on tape en jouant, y compris dans l'aperçu"
-      ]
+      ],
+      "capture": {
+        "version": "1.7.0",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "4-cavapo",
@@ -500,7 +547,11 @@
       ],
       "roadmap": [
         "Le critère de validation, mesuré par un joueur : une partie dure"
-      ]
+      ],
+      "capture": {
+        "version": "0.1.0",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "crazyracing",
@@ -538,7 +589,11 @@
       ],
       "roadmap": [
         "Le critère de validation, mesuré (voir DESIGN.md)"
-      ]
+      ],
+      "capture": {
+        "version": "0.4.0",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "kingvi",
@@ -570,7 +625,11 @@
         "Éditeur : le mode « Agrandir » reste actif d'un « + » au suivant (l'éditeur se rouvre agrandi, `keepGrowing`) ; il ne s'éteint qu'en recliquant sur « Agrandir »",
         "La terre nue du bas (grève, landes) est nettement plus claire (`BARE_DARK` 0,3 au lieu de 0,86) : le viking, bleu nuit, s'y lit ; la neige profonde (`snowDepth`) ne vient plus que là où la neige tient (le viking ne s'enfonce plus sur la grève)",
         "Le grand sapin du pont garde un rond de neige à son pied, visible de loin ; la phrase de Kári au bord du ravin le désigne"
-      ]
+      ],
+      "capture": {
+        "version": "1.70.2",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "pierre-et-les-rats",
@@ -602,7 +661,11 @@
         "Une carte vraiment organique : la grille de la ville est un maillage de quadrilatères irréguliers (comme dans un plan relaxé), la Seine serpente sur toute la carte et la courbe entraîne les rues et les îlots",
         "Les berges ondulent, les avenues se décalent de quelques cases d'un boulevard à l'autre (carrefours en baïonnette), de grands îlots sont coupés par des rues de biais ; deux boulevards ne sont plus que des rues de 2 cases",
         "Les ponts restent des rectangles droits"
-      ]
+      ],
+      "capture": {
+        "version": "2.3.0",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "factokid",
@@ -632,7 +695,10 @@
       "visible": true,
       "stars": 3,
       "tier": "secondaire",
-      "updated": "2026-09-10"
+      "updated": "2026-09-10",
+      "capture": {
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "frere-de-la-cote",
@@ -663,7 +729,10 @@
       "visible": true,
       "stars": 4,
       "tier": "primaire",
-      "updated": "2026-08-29"
+      "updated": "2026-08-29",
+      "capture": {
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "space-crusader",
@@ -699,7 +768,10 @@
         "Palier 2 : les rangées arrière deviennent hostiles (réutilise le système",
         "**Intentions visibles** (à la Slay the Spire) : une tourelle réveillée"
       ],
-      "updated": "2026-08-03"
+      "updated": "2026-08-03",
+      "capture": {
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "Mission-secrete",
@@ -758,7 +830,10 @@
       "visible": true,
       "stars": 3,
       "tier": "secondaire",
-      "updated": "2026-09-17"
+      "updated": "2026-09-17",
+      "capture": {
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "les-carnets-wp",
@@ -785,7 +860,10 @@
       "featured": false,
       "visible": true,
       "stars": 3,
-      "tier": "secondaire"
+      "tier": "secondaire",
+      "capture": {
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "game-system",
@@ -867,7 +945,11 @@
       "updated": "2026-12-24",
       "lastChanges": [
         "Europa 3D : les bâtiments voisins restent de simples silhouettes, sans fausses fenêtres allumées la nuit"
-      ]
+      ],
+      "capture": {
+        "version": "1.173.2",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "desert",
@@ -879,10 +961,10 @@
       ],
       "tags": [],
       "summary": "À compléter.",
-      "thumbnail": "assets/projects/desert/thumb.jpg",
+      "thumbnail": null,
       "screenshots": [],
       "links": {
-        "demo": "https://supershivas.github.io/desert/",
+        "demo": null,
         "repo": "https://github.com/supershivas/desert",
         "article": null,
         "sources": []
@@ -891,7 +973,7 @@
       "tier": "secondaire",
       "stars": 1,
       "featured": false,
-      "visible": true,
+      "visible": false,
       "updated": "2026-11-06"
     },
     {
@@ -931,7 +1013,11 @@
         "Flux en 3D ; légende de la couche Flux",
         "D'autres missions (personnes / h avec l'occupation de jeu, conflits, bus) ; récompense (étoiles ?) à redéfinir",
         "Les bandeaux experts restent denses (section, carrefour, flux)"
-      ]
+      ],
+      "capture": {
+        "version": "0.10.0",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "factsheet-creator",
@@ -942,7 +1028,7 @@
         "Vanilla JS"
       ],
       "tags": [],
-      "summary": "À compléter.",
+      "summary": "Éditeur de fiches A4 recto-verso à la mise en page stricte, avec graphiques, tableaux et export PDF. Prévu pour ordinateur.",
       "thumbnail": "assets/projects/factsheet-creator/thumb.jpg",
       "screenshots": [],
       "links": {
@@ -960,18 +1046,25 @@
       "updated": "2026-12-15",
       "lastChanges": [
         "Champ de texte riche du panneau : il démarre sur une ligne et grandit avec le texte, sans barre de défilement"
-      ]
+      ],
+      "capture": {
+        "version": "1.26.3",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "cyclop-td",
-      "title": "Cyclopéen : tenir la ligne",
-      "type": "app",
+      "title": "On ne passe pas",
+      "type": "jeu",
       "tech": "Vanilla JS",
       "stack": [
         "Vanilla JS"
       ],
-      "tags": [],
-      "summary": "Tower defense en pixel art, vu du dessus, une campagne de quinze missions en 14-18. Terrain destructible, lignes de vue réelles, vagues qui choisissent leur chemin.",
+      "tags": [
+        "tower defense",
+        "Grande Guerre"
+      ],
+      "summary": "Tower defense en pixel art, vu de trois quarts : une campagne de quinze missions en 14-18, avec des vagues qui choisissent leur chemin.",
       "thumbnail": "assets/projects/cyclop-td/thumb.jpg",
       "screenshots": [],
       "links": {
@@ -997,7 +1090,11 @@
         "Mode sans fin après la douzième vague.",
         "Une défense propre à chaque front.",
         "Mission de contre-attaque : avancer sa ligne et détruire les batteries (proposée en 0.2.0, pas retenue pour l'instant)."
-      ]
+      ],
+      "capture": {
+        "version": "0.47.1",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "paris-1871",
@@ -1008,7 +1105,7 @@
         "Vanilla JS"
       ],
       "tags": [],
-      "summary": "À compléter.",
+      "summary": "Se promener en 3D dans le Paris de 1871, y placer des personnages et cadrer une case, exportée en noir et blanc façon gravure de Piranèse pour des décors de bande dessinée.",
       "thumbnail": "assets/projects/paris-1871/thumb.jpg",
       "screenshots": [],
       "links": {
@@ -1027,7 +1124,11 @@
       "lastChanges": [
         "Grave plus vite : le travail est partagé entre les cœurs de l'appareil, et l'écran ne se fige presque plus",
         "Les premiers traits apparaissent plus tôt ; changer un réglage ne refait plus toute la scène"
-      ]
+      ],
+      "capture": {
+        "version": "1.1.1",
+        "date": "2026-12-29"
+      }
     },
     {
       "slug": "front-14-18",
@@ -1039,7 +1140,7 @@
       ],
       "tags": [],
       "summary": "Un champ de bataille de 14-18 en 3D où l'on se promène : tranchées, no man's land, village en ruine, artillerie, chars. On choisit le moment, la saison et la météo, on pose des soldats et des objets, et la vue se dessine en noir et blanc, à l'eau-forte façon Piranèse, au feutre pinceau ou en ligne claire, exportée en PNG pour des décors de bande dessinée.",
-      "thumbnail": null,
+      "thumbnail": "assets/projects/front-14-18/thumb.jpg",
       "screenshots": [],
       "links": {
         "demo": "https://supershivas.github.io/front-14-18/",
@@ -1058,7 +1159,11 @@
         "Ajoute le bouton « Rendu » : désactivé, la vue reste en esquisse et on se déplace sans attendre le dessin",
         "Barbelés lointains éclaircis : les fils ne s'empilent plus en masse noire",
         "Sol de nuit au pinceau et au marqueur : masses noires et flaques de lune au lieu d'un gris égal"
-      ]
+      ],
+      "capture": {
+        "version": "1.3.0",
+        "date": "2026-12-29"
+      }
     }
   ],
   "ignoredRepos": [

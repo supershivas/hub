@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.7.0 — 2026-12-29
+- Ajoute la page Organiser : nom, type, étoiles et visibilité de tous les projets, à publier en un geste
+- Les captures montrent l'intérieur des apps et des jeux, plus l'écran d'accueil
+- Les captures se refont toutes seules quand une app a beaucoup changé
+- Le type se change aussi depuis la fiche d'un projet
+- Les nouveaux jeux sont reconnus comme des jeux dès leur ajout
+
 ## 1.6.0 — 2026-11-23
 - Ajoute le mini-outil Équilibre : après des dépenses communes, il dit qui doit combien à qui, en proportion des salaires
 - Les salaires de J et B sont communs aux mini-outils

@@ -53,7 +53,7 @@ Le workflow `.github/workflows/sync-repos.yml` tourne toutes les 6 heures (et à
 - Les entrées créées automatiquement sont à relire : complète le résumé et la description à ta guise.
 - Déclenchement immédiat possible depuis un autre dépôt : `repository_dispatch` de type `nouvelle-app`.
 
-Captures : `node scripts/screenshot.mjs` (projets sans miniature) ou `--all` (toutes), après `npm i --no-save playwright`.
+Captures : `node scripts/screenshot.mjs` (projets sans miniature), `--perimees` (apps qui ont beaucoup changé), `--all` (toutes) ou un slug ; gestes à faire dans chaque app : `scripts/captures.mjs`. À lancer, après `npm i --no-save playwright`.
 
 ## Design system
 

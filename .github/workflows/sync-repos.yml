@@ -1,6 +1,7 @@
 name: Synchroniser les projets
 
-# Ajoute automatiquement au hub les nouveaux dépôts publics du compte, avec une capture de leur démo.
+# Ajoute automatiquement au hub les nouveaux dépôts publics du compte, avec une capture de leur démo,
+# et refait la capture des apps dont la version a nettement avancé.
 on:
   schedule:
     - cron: '17 */6 * * *'
@@ -27,16 +28,18 @@ jobs:
         run: node scripts/sync-repos.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Capturer les démos des nouveaux projets
-        run: |
-          git diff --quiet data/projects.json && exit 0
-          npm i --no-save playwright
-          npx playwright install --with-deps chromium
-          node scripts/screenshot.mjs
       - name: Mettre à jour versions, modifications et roadmap
         run: node scripts/enrich-projects.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Capturer les nouveaux projets et ceux qui ont beaucoup changé
+        continue-on-error: true   # une capture ratée ne bloque pas les versions et les dates
+        timeout-minutes: 20
+        run: |
+          node scripts/screenshot.mjs --perimees --liste | grep '^À capturer' || exit 0
+          npm i --no-save playwright
+          npx playwright install --with-deps chromium
+          node scripts/screenshot.mjs --perimees
       - name: Valider
         run: node scripts/new-project.mjs --validate
       - name: Publier

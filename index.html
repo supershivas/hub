@@ -13,8 +13,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.11.0/dist/tabler-icons.min.css">
-  <link rel="stylesheet" href="mobile.css?v=1.6.0">
-  <link rel="stylesheet" href="css/style.css?v=1.6.0">
+  <link rel="stylesheet" href="mobile.css?v=1.7.0">
+  <link rel="stylesheet" href="css/style.css?v=1.7.0">
 </head>
 <body>
   <header class="app-header safe-top">
@@ -41,11 +41,13 @@
         <ul id="changelog" class="changelog"></ul>
       </section>
       <section>
-        <h3>Étoiles</h3>
+        <h3>Classement des projets</h3>
+        <a class="btn" href="#/organiser" id="organiser-link"><i class="ti ti-adjustments"></i> Organiser : noms, types, étoiles</a>
         <p class="hint" id="publish-status">Rien à publier</p>
-        <label class="field">Jeton GitHub (accès Contents en écriture sur le dépôt hub, gardé dans ce navigateur)
+        <label class="field">Jeton GitHub (gardé dans ce navigateur)
           <input type="password" id="gh-token" autocomplete="off" placeholder="github_pat_…"></label>
-        <button class="btn" type="button" id="publish-btn" disabled><i class="ti ti-upload"></i> Publier les étoiles</button>
+        <p class="hint">À créer une seule fois : <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">nouveau jeton sur GitHub</a>, limité au dépôt « hub », permission « Contents » en lecture et écriture.</p>
+        <button class="btn" type="button" id="publish-btn" disabled><i class="ti ti-upload"></i> Publier</button>
       </section>
       <section>
         <h3>Données</h3>
@@ -56,6 +58,6 @@
   </dialog>
 
   <div id="toast" class="toast" role="status" aria-live="polite" popover="manual"></div>
-  <script type="module" src="js/app.js?v=1.6.0"></script>
+  <script type="module" src="js/app.js?v=1.7.0"></script>
 </body>
 </html>

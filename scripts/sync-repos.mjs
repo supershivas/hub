@@ -34,6 +34,13 @@ const guessTech = r => {
   return !r.language || /^(JavaScript|HTML|CSS)$/.test(r.language) ? 'Vanilla JS' : r.language;
 };
 
+// Un jeu fait avec game-system a ce fichier : plus sûr que le topic GitHub, souvent oublié.
+async function isGame(r) {
+  try {
+    return (await fetch(`https://raw.githubusercontent.com/${owner}/${r.name}/${r.default_branch}/.claude/conventions-jeu.md`, { method: 'HEAD', signal: AbortSignal.timeout(10000) })).ok;
+  } catch { return false; }
+}
+
 async function pageInfo(url) {
   try {
     const res = await fetch(url, { signal: AbortSignal.timeout(10000) });
@@ -55,7 +62,7 @@ for (const r of await repos()) {
   const summary = r.description || info.description || 'À compléter.';
   const tech = guessTech(r);
   db.projects.push({
-    slug: r.name, title: info.title || r.name, type: guessType(r.topics || []), tech,
+    slug: r.name, title: info.title || r.name, type: await isGame(r) ? 'jeu' : guessType(r.topics || []), tech,
     stack: [tech], tags: r.topics || [], summary,
     thumbnail: null, screenshots: [],
     links: { demo, repo: r.html_url, article: null, sources: [] },

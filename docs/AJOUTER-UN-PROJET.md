@@ -35,7 +35,7 @@ Copie le bloc de `data/example-project.json` dans le tableau `projects` de `data
 | `links.sources` | non | Liens libres `{ "label": "…", "url": "…" }` |
 | `status` | non | `active`, `archive`, `prototype` |
 | `year` | non | Année |
-| `tier` | non | `primaire` (usage quotidien) ou `secondaire`. Les primaires passent devant dans le tri par étoiles |
+| `tier` | non | `primaire` (usage quotidien) ou `secondaire` |
 | `stars` | non | Importance de 1 à 5 : à régler à la main, 1 par défaut pour un nouveau dépôt |
 | `version`, `updated`, `lastChanges`, `roadmap` | non | Remplis automatiquement toutes les 6 h depuis `version.json`, `CHANGELOG.md` et `ROADMAP.md` du dépôt (racine, `public/` ou `docs/`). Ne pas les éditer à la main |
 | `featured` | non | Réservé à un usage futur (mise en avant) |

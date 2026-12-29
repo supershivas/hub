@@ -1,11 +1,12 @@
-import { startUpdateCheck, loadVersion, loadChangelog, downloadJSON } from '../app-update.js?v=1.6.0';
-import { renderCreate } from './creer.js?v=1.6.0';
-import { renderOutils } from './outils.js?v=1.6.0';
+import { startUpdateCheck, loadVersion, loadChangelog, downloadJSON } from '../app-update.js?v=1.7.0';
+import { renderCreate } from './creer.js?v=1.7.0';
+import { renderOutils } from './outils.js?v=1.7.0';
+import { renderOrganiser, typePicker } from './organiser.js?v=1.7.0';
 
 const TYPES = { app: 'App', jeu: 'Jeu', site: 'Site' };
 const view = document.getElementById('view');
 let data = { site: {}, links: [], projects: [] };
-let publishedStars = {};
+let published = {};
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const safeUrl = u => (/^(https?:|mailto:)/.test(u) ? u : '#');
@@ -17,25 +18,40 @@ const pref = (key, value) => {
   return null;
 };
 
-/* ── Étoiles modifiables : enregistrées ici tout de suite, publiées sur le dépôt à la demande ── */
+/* ── Réglages d'un projet (nom, type, étoiles, visibilité) : enregistrés ici tout de suite,
+   publiés sur le dépôt à la demande ── */
 const REPO_API = 'https://api.github.com/repos/supershivas/hub/contents/data/projects.json';
+const FIELDS = ['title', 'type', 'stars', 'visible'];
+const fieldOf = (p, f) => (f === 'visible' ? p.visible !== false : p[f]);
 const readJSON = (key, fallback) => { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } };
-let starEdits = readJSON('hub-stars', {});
-const saveEdits = () => pref('hub-stars', JSON.stringify(starEdits));
-const pendingSlugs = () => Object.keys(starEdits);
+let edits = readJSON('hub-edits', null);
+if (!edits) {   // ancien format : seulement des étoiles, { slug: n }
+  edits = Object.fromEntries(Object.entries(readJSON('hub-stars', {})).map(([slug, stars]) => [slug, { stars }]));
+}
+const saveEdits = () => pref('hub-edits', JSON.stringify(edits));
+const pendingSlugs = () => Object.keys(edits);
 
-function applyStarEdits() {
-  // une retouche déjà publiée (valeur identique à celle du fichier) n'a plus lieu d'être
-  starEdits = Object.fromEntries(Object.entries(starEdits).filter(([slug, n]) => publishedStars[slug] !== undefined && publishedStars[slug] !== n));
+function edit(p, field, value) {
+  p[field] = value;
+  const e = { ...edits[p.slug], [field]: value };
+  if (published[p.slug]?.[field] === value) delete e[field];
+  if (Object.keys(e).length) edits[p.slug] = e; else delete edits[p.slug];
   saveEdits();
-  data.projects.forEach(p => { if (starEdits[p.slug]) p.stars = starEdits[p.slug]; });
+}
+
+function applyEdits() {
+  const waiting = edits;
+  edits = {};
+  // edit() écarte ce qui est déjà publié
+  data.projects.forEach(p => FIELDS.forEach(f => { if (waiting[p.slug]?.[f] !== undefined) edit(p, f, waiting[p.slug][f]); }));
+  saveEdits();
 }
 
 function starPicker(p) {
   const n = p.stars || 0;
   return `<div><h3>Importance</h3><div class="star-picker" role="radiogroup" aria-label="Importance de ${esc(p.title)}">${
     [1, 2, 3, 4, 5].map(i => `<button type="button" class="star-btn${i <= n ? ' on' : ''}" role="radio" aria-checked="${i === n}" data-star="${i}" aria-label="${i} étoile${i > 1 ? 's' : ''}"><i class="ti ti-star"></i></button>`).join('')}</div>
-    ${starEdits[p.slug] ? '<p class="hint">Modifié dans ce navigateur, à publier depuis les Réglages.</p>' : ''}</div>`;
+    ${edits[p.slug] ? '<p class="hint">Modifié dans ce navigateur, à publier depuis <a href="#/organiser">Organiser</a>.</p>' : ''}</div>`;
 }
 
 function stars(p) {
@@ -82,7 +98,7 @@ function parseRoute() {
 
 function render() {
   const { parts, params } = parseRoute();
-  const section = ['liens', 'creer', 'outils'].includes(parts[0]) ? parts[0] : parts[0] === 'p' ? 'p' : 'home';
+  const section = ['liens', 'creer', 'outils', 'organiser'].includes(parts[0]) ? parts[0] : parts[0] === 'p' ? 'p' : 'home';
   document.querySelectorAll('[data-nav]').forEach(a => {
     const on = a.dataset.nav === section;
     on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
@@ -92,6 +108,10 @@ function render() {
   else if (parts[0] === 'liens') renderLinks();
   else if (parts[0] === 'outils') renderOutils(view, parts[1]);
   else if (parts[0] === 'creer') renderCreate(view, parts[1], { projects: data.projects, toast });
+  else if (parts[0] === 'organiser') renderOrganiser(view, {
+    projects: data.projects, types: TYPES, esc, edit, thumb, publish: publishFromPage,
+    editedCount: () => pendingSlugs().length, isEdited: slug => !!edits[slug],
+  });
   else renderHome(params);
   if (!render.first) { window.scrollTo(0, 0); }
   render.first = false;
@@ -134,7 +154,7 @@ function renderHome(params) {
       <div class="chips" role="group" aria-label="Filtrer par techno">${chip('tech', '', 'Toutes technos')}${techs.map(t => chip('tech', t, t)).join('')}</div>
       <div class="toolbar-row">
         <span class="toolbar-label"><i class="ti ti-clock"></i> Dernière mise à jour d'abord</span>
-        <div class="view-toggle" role="group" aria-label="Affichage">${viewBtn('cartes', 'layout-grid', 'Afficher en cartes')}${viewBtn('liste', 'list', 'Afficher en liste')}</div>
+        <div class="view-toggle" role="group" aria-label="Affichage"><a class="icon-btn" href="#/organiser" aria-label="Organiser les projets" title="Organiser les projets"><i class="ti ti-adjustments"></i></a>${viewBtn('cartes', 'layout-grid', 'Afficher en cartes')}${viewBtn('liste', 'list', 'Afficher en liste')}</div>
       </div>
       <div class="count" aria-live="polite">${shown.length} projet${shown.length > 1 ? 's' : ''}</div>
     </div>
@@ -236,6 +256,7 @@ function renderDetail(slug) {
           ${releaseInfo(p)}
         </div>
         <aside class="panel">
+          <div><h3>Type</h3>${typePicker(p, TYPES, esc)}</div>
           ${starPicker(p)}
           <div class="link-list">${btn(l.demo, 'player-play', 'Voir la démo', true)}${btn(l.repo, 'brand-github', 'Code source')}${btn(l.article, 'article', 'Article / post-mortem')}${extra}</div>
           <div><h3>Stack</h3><div class="meta">${(p.stack || []).map(s => `<span class="tag">${esc(s)}</span>`).join('')}</div></div>
@@ -245,12 +266,14 @@ function renderDetail(slug) {
     </article>`;
   view.querySelectorAll('[data-star]').forEach(b => b.addEventListener('click', () => {
     const n = Number(b.dataset.star);
-    p.stars = n;
-    const published = publishedStars[p.slug];
-    if (n === published) delete starEdits[p.slug]; else starEdits[p.slug] = n;
-    saveEdits();
+    edit(p, 'stars', n);
     renderDetail(slug);
     view.querySelector(`[data-star="${n}"]`)?.focus();
+  }));
+  view.querySelectorAll('[data-type]').forEach(b => b.addEventListener('click', () => {
+    edit(p, 'type', b.dataset.type);
+    renderDetail(slug);
+    view.querySelector(`[data-type="${b.dataset.type}"]`)?.focus();
   }));
 }
 
@@ -266,7 +289,7 @@ function renderLinks() {
 /* ── Réglages ── */
 function refreshPublish() {
   const n = pendingSlugs().length;
-  document.getElementById('publish-status').textContent = n ? `${n} étoile${n > 1 ? 's' : ''} à publier` : 'Rien à publier';
+  document.getElementById('publish-status').textContent = n ? `${n} projet${n > 1 ? 's' : ''} à publier` : 'Rien à publier';
   document.getElementById('publish-btn').disabled = !n;
 }
 
@@ -275,10 +298,10 @@ const b64 = {
   encode: s => btoa(Array.from(new TextEncoder().encode(s), c => String.fromCharCode(c)).join('')),
 };
 
-async function publishStars() {
+async function publishEdits() {
   const status = document.getElementById('publish-status');
   const token = document.getElementById('gh-token').value.trim();
-  if (!token) { status.textContent = 'Colle d’abord ton jeton GitHub.'; return; }
+  if (!token) { status.textContent = 'Colle d’abord ton jeton GitHub.'; return false; }
   pref('hub-gh-token', token);
   const headers = { Accept: 'application/vnd.github+json', Authorization: `Bearer ${token}` };
   status.textContent = 'Publication…';
@@ -288,20 +311,40 @@ async function publishStars() {
     if (!res.ok) throw new Error(res.status === 401 || res.status === 403 ? 'jeton refusé' : `lecture ${res.status}`);
     const file = await res.json();
     const remote = JSON.parse(b64.decode(file.content));
-    const sent = { ...starEdits };
-    remote.projects.forEach(p => { if (sent[p.slug]) p.stars = sent[p.slug]; });
+    const sent = structuredClone(edits);
+    remote.projects.forEach(p => Object.assign(p, sent[p.slug]));
     const put = await fetch(REPO_API, {
       method: 'PUT', headers,
-      body: JSON.stringify({ message: 'Met à jour les étoiles des projets', content: b64.encode(JSON.stringify(remote, null, 2) + '\n'), sha: file.sha, branch: 'main' }),
+      body: JSON.stringify({ message: 'Met à jour le classement des projets', content: b64.encode(JSON.stringify(remote, null, 2) + '\n'), sha: file.sha, branch: 'main' }),
     });
     if (!put.ok) throw new Error(put.status === 409 ? 'le fichier a changé, réessaie' : `écriture ${put.status}`);
-    Object.keys(sent).forEach(slug => { publishedStars[slug] = sent[slug]; delete starEdits[slug]; });
-    saveEdits();
+    Object.entries(sent).forEach(([slug, e]) => Object.assign(published[slug] ??= {}, e));
+    applyEdits();   // garde ce qui a été modifié pendant l'envoi
     status.textContent = 'Publié. Le site se met à jour dans une minute.';
-    document.getElementById('publish-btn').disabled = true;
+    document.getElementById('publish-btn').disabled = !pendingSlugs().length;
+    return true;
   } catch (e) {
     status.textContent = `Échec : ${e.message}`;
+    return false;
   }
+}
+
+// Les Réglages s'ouvrent après la lecture du changelog : agir une fois la modale là.
+function waitOpen(then, tries = 40) {
+  if (document.getElementById('settings').open) then();
+  else if (tries) setTimeout(() => waitOpen(then, tries - 1), 50);
+}
+
+// Depuis la page Organiser : le résultat en toast, ou les Réglages s'il manque le jeton.
+async function publishFromPage() {
+  if (!document.getElementById('gh-token').value.trim()) {
+    document.getElementById('settings-btn').click();
+    toast('Colle ton jeton GitHub, puis « Publier »');
+    waitOpen(() => document.getElementById('gh-token').focus());
+    return;
+  }
+  await publishEdits();
+  toast(document.getElementById('publish-status').textContent);
 }
 
 async function setupSettings() {
@@ -316,7 +359,9 @@ async function setupSettings() {
   });
   const tokenInput = document.getElementById('gh-token');
   tokenInput.value = pref('hub-gh-token') || '';
-  document.getElementById('publish-btn').addEventListener('click', publishStars);
+  document.getElementById('publish-btn').addEventListener('click', async () => {
+    if (await publishEdits() && parseRoute().parts[0] === 'organiser') { dlg.close(); render(); toast('Publié. Le site se met à jour dans une minute.'); }
+  });
   document.getElementById('settings-close').addEventListener('click', () => dlg.close());
   dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
   document.getElementById('export-btn').addEventListener('click', () => downloadJSON(data, 'projects.json'));
@@ -333,8 +378,8 @@ async function init() {
   }
   data.schemaVersion ??= 1;   // format de projects.json ; migrer ici les anciens formats s'il change
   if (typeof document.getElementById('toast').showPopover !== 'function') document.getElementById('toast').hidden = true;
-  publishedStars = Object.fromEntries(data.projects.map(p => [p.slug, p.stars]));
-  applyStarEdits();
+  published = Object.fromEntries(data.projects.map(p => [p.slug, Object.fromEntries(FIELDS.map(f => [f, fieldOf(p, f)]))]));
+  applyEdits();
   setupSettings();
   window.addEventListener('hashchange', () => { document.title = 'Supershivas — apps, jeux et sites'; render(); });
   render();
