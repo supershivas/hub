@@ -68,10 +68,10 @@
       "visible": true,
       "stars": 5,
       "tier": "primaire",
-      "version": "1.41.3",
-      "updated": "2026-12-22",
+      "version": "1.42.0",
+      "updated": "2026-12-29",
       "lastChanges": [
-        "Supprime le saut du défilement sur téléphone : la note ouverte ne change plus de taille quand on la fait défiler"
+        "Ouvre l'app presque immédiatement : le dernier accueil s'affiche tout de suite, puis se met à jour en arrière-plan"
       ]
     },
     {
@@ -262,12 +262,11 @@
       "visible": true,
       "stars": 3,
       "tier": "secondaire",
-      "version": "1.5.0",
-      "updated": "2026-10-26",
+      "version": "1.14.0",
+      "updated": "2026-12-29",
       "lastChanges": [
-        "Le panneau de droite n'affiche plus que les propriétés de la sélection (objet, colonne, lumière ou pièce) ; sans sélection, le plan prend toute la largeur",
-        "Barre d'outils : « Ajouter » (catalogue avec icônes), « Pièce » et « Éléments » (liste) ; réglages du rendu dans la vue 3D ; menu Aide avec les raccourcis",
-        "Couleurs en palette flottante, champs sur trois colonnes, options rares repliées ; sur mobile, feuille en bas de l'écran"
+        "Bureau MITTZON aussi en 160 × 80 cm",
+        "Bureaux et tables : lampe Tolomeo Micro bleue en option, elle éclaire vraiment le plateau en 3D"
       ]
     },
     {
@@ -986,12 +985,10 @@
       "stars": 1,
       "featured": false,
       "visible": true,
-      "version": "0.44.1",
-      "updated": "2026-12-28",
+      "version": "0.47.1",
+      "updated": "2026-12-29",
       "lastChanges": [
-        "Écran de départ : le bouton « Jouer » est au milieu. Derrière, les soldats du jeu, les cinq héros et un chien passent à contre-jour, de près et de loin.",
-        "Un tambour et une corne grave quand l'illustration d'une mission arrive ; une vraie explosion quand elle est trouée pour lancer la bataille. À la trêve, c'est une boule de neige.",
-        "Un petit bruit de bois sur chaque bouton."
+        "Plus de feu ni de fumée devant les forts, plus d'objets qui traînent dans la cour : on voit la citadelle en entier."
       ],
       "roadmap": [
         "Lisibilité et confort sur un vrai iPhone et avec un vrai Backbone.",
@@ -1030,6 +1027,37 @@
       "lastChanges": [
         "Grave plus vite : le travail est partagé entre les cœurs de l'appareil, et l'écran ne se fige presque plus",
         "Les premiers traits apparaissent plus tôt ; changer un réglage ne refait plus toute la scène"
+      ]
+    },
+    {
+      "slug": "front-14-18",
+      "title": "Le front 14-18",
+      "type": "app",
+      "tech": "Vanilla JS",
+      "stack": [
+        "Vanilla JS"
+      ],
+      "tags": [],
+      "summary": "Un champ de bataille de 14-18 en 3D où l'on se promène : tranchées, no man's land, village en ruine, artillerie, chars. On choisit le moment, la saison et la météo, on pose des soldats et des objets, et la vue se dessine en noir et blanc, à l'eau-forte façon Piranèse, au feutre pinceau ou en ligne claire, exportée en PNG pour des décors de bande dessinée.",
+      "thumbnail": null,
+      "screenshots": [],
+      "links": {
+        "demo": "https://supershivas.github.io/front-14-18/",
+        "repo": "https://github.com/supershivas/front-14-18",
+        "article": null,
+        "sources": []
+      },
+      "status": "active",
+      "tier": "secondaire",
+      "stars": 1,
+      "featured": false,
+      "visible": true,
+      "version": "1.3.0",
+      "updated": "2026-12-29",
+      "lastChanges": [
+        "Ajoute le bouton « Rendu » : désactivé, la vue reste en esquisse et on se déplace sans attendre le dessin",
+        "Barbelés lointains éclaircis : les fils ne s'empilent plus en masse noire",
+        "Sol de nuit au pinceau et au marqueur : masses noires et flaques de lune au lieu d'un gris égal"
       ]
     }
   ],
