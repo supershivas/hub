@@ -68,10 +68,10 @@
       "visible": true,
       "stars": 5,
       "tier": "primaire",
-      "version": "1.42.0",
+      "version": "1.43.0",
       "updated": "2026-12-29",
       "lastChanges": [
-        "Ouvre l'app presque immédiatement : le dernier accueil s'affiche tout de suite, puis se met à jour en arrière-plan"
+        "Permet de réorganiser les favoris sur téléphone : « Réorganiser », puis glisser par la poignée"
       ],
       "capture": {
         "version": "1.42.0",
