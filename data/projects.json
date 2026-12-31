@@ -1164,6 +1164,31 @@
         "version": "1.3.0",
         "date": "2026-12-29"
       }
+    },
+    {
+      "slug": "on-mange-quoi",
+      "title": "on-mange-quoi",
+      "type": "app",
+      "tech": "Vanilla JS",
+      "stack": [
+        "Vanilla JS"
+      ],
+      "tags": [],
+      "summary": "À compléter.",
+      "thumbnail": null,
+      "screenshots": [],
+      "links": {
+        "demo": "https://supershivas.github.io/on-mange-quoi/",
+        "repo": "https://github.com/supershivas/on-mange-quoi",
+        "article": null,
+        "sources": []
+      },
+      "status": "active",
+      "tier": "secondaire",
+      "stars": 1,
+      "featured": false,
+      "visible": true,
+      "updated": "2026-12-31"
     }
   ],
   "ignoredRepos": [
