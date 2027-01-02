@@ -68,10 +68,10 @@
       "visible": true,
       "stars": 5,
       "tier": "primaire",
-      "version": "1.43.1",
+      "version": "1.43.2",
       "updated": "2027-01-02",
       "lastChanges": [
-        "Empêche les signes » : ; ! ? de se retrouver seuls en début de ligne : l'espace qui les précède devient insécable (ainsi que celle qui suit «), à la frappe, au collage et dans les notes existantes"
+        "Corrige sur iPhone et Mac (Safari) les signes » : ; ! ? qui passaient encore seuls à la ligne"
       ],
       "capture": {
         "version": "1.42.0",
