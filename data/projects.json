@@ -68,10 +68,10 @@
       "visible": true,
       "stars": 5,
       "tier": "primaire",
-      "version": "1.43.0",
-      "updated": "2026-12-29",
+      "version": "1.43.1",
+      "updated": "2027-01-02",
       "lastChanges": [
-        "Permet de réorganiser les favoris sur téléphone : « Réorganiser », puis glisser par la poignée"
+        "Empêche les signes » : ; ! ? de se retrouver seuls en début de ligne : l'espace qui les précède devient insécable (ainsi que celle qui suit «), à la frappe, au collage et dans les notes existantes"
       ],
       "capture": {
         "version": "1.42.0",
